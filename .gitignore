@@ -1,0 +1,5 @@
+*.venv/**
+*trash/**
+*.ipynb
+*__pycache__
+.vscode
