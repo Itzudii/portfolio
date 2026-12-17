@@ -1,144 +1,570 @@
 {
-    "Car-Rental-Website-Flask-python": {
-        "language": {
-            "HTML": 24195,
-            "CSS": 5765,
-            "Python": 5501
-        },
+    "Itzudii": {
+        "language": {},
         "tree": {
-            "README.md": null,
-            "app.py": null,
-            "requirements.txt": null,
-            "static": {
-                "car_image": {
-                    "Ertiga.png": null,
-                    "Kia_Carens.png": null,
-                    "Mahindra_XUV_700.png": null,
-                    "Maruti_Baleno.png": null,
-                    "Tata_Nexon.png": null,
-                    "alto.jpeg": null,
-                    "hyundai_elite_i20.png": null,
-                    "hyundai_verna.png": null
-                },
-                "css": {
-                    "dashboard.css": null,
-                    "email_verification.css": null
-                },
-                "remove_logo.png": null,
-                "remove_logo2.png": null,
-                "travel.jpg": null,
-                "wallpaper.jpg": null
-            },
-            "templates": {
-                "dashboard.html": null,
-                "email_verification.html": null,
-                "otp.html": null,
-                "payment.html": null,
-                "thank.html": null
-            },
-            "vercel.json": null
+            "README.md": null
         },
         "commits": {
             "main": [
                 {
-                    "sha": "a5b08289aba6a93aa5d26bd0ff7c3345922db460",
-                    "date": "2024-09-18T17:16:50Z",
-                    "message": "Update app.py"
+                    "sha": "f1a4015b396899d7cd112d856c1609b3dcf57d13",
+                    "date": "2026-12-16T14:04:32Z",
+                    "message": "add content"
                 },
                 {
-                    "sha": "e777e6c479be8d69928e9551bde5f74b6454bd2b",
-                    "date": "2024-09-13T10:25:05Z",
-                    "message": "Update app.py"
+                    "sha": "d1a3f07ef2738da1ea3ecde796555c4d93d5fff5",
+                    "date": "2026-12-16T14:03:31Z",
+                    "message": "first commit"
+                }
+            ]
+        }
+    },
+    "JSnake-JS": {
+        "language": {
+            "JavaScript": 57455,
+            "HTML": 1418
+        },
+        "tree": {
+            "CONTRIBUTING.md": null,
+            "JSNAKE": {
+                "Flappy": {
+                    "base.js": null,
+                    "bg.js": null,
+                    "bird.js": null,
+                    "flappy.js": null,
+                    "lpipe.js": null,
+                    "score.js": null,
+                    "sound": {
+                        "flappy_sound.mp3": null,
+                        "game-background-359782.mp3": null
+                    },
+                    "sprites": {
+                        "0.png": null,
+                        "1.png": null,
+                        "2.png": null,
+                        "3.png": null,
+                        "4.png": null,
+                        "5.png": null,
+                        "6.png": null,
+                        "7.png": null,
+                        "8.png": null,
+                        "9.png": null,
+                        "UI": {
+                            "PlayButton.png": null,
+                            "PlayButtonHighlight.png": null,
+                            "QuitButton.png": null,
+                            "QuitButtonHighlight.png": null
+                        },
+                        "background-day.png": null,
+                        "background-night.png": null,
+                        "base.png": null,
+                        "bluebird-downflap.png": null,
+                        "bluebird-midflap.png": null,
+                        "bluebird-upflap.png": null,
+                        "gameover.png": null,
+                        "home.png": null,
+                        "message.png": null,
+                        "pipe-green.png": null,
+                        "pipe-red.png": null,
+                        "play-button.png": null,
+                        "redbird-downflap.png": null,
+                        "redbird-midflap.png": null,
+                        "redbird-upflap.png": null,
+                        "retry.png": null,
+                        "yellowbird-downflap.png": null,
+                        "yellowbird-midflap.png": null,
+                        "yellowbird-upflap.png": null
+                    },
+                    "upipe.js": null
+                },
+                "Icons": {
+                    "flappy.png": null,
+                    "snake.png": null
+                },
+                "MAIN.html": null,
+                "Snake": {
+                    "snake.js": null
+                },
+                "main.js": null,
+                "setting.js": null,
+                "src": {
+                    "abtrsaction_sprite.js": null,
+                    "display.js": null,
+                    "draw.js": null,
+                    "event.js": null,
+                    "font.js": null,
+                    "group.js": null,
+                    "html.js": null,
+                    "image.js": null,
+                    "jsnake.js": null,
+                    "main.js": null,
+                    "random.js": null,
+                    "rect.js": null,
+                    "resources.js": null,
+                    "sound.js": null,
+                    "sprite.js": null,
+                    "surface.js": null
+                }
+            },
+            "LICENCE.txt": null,
+            "README.md": null
+        },
+        "commits": {
+            "main": [
+                {
+                    "sha": "84defb67f3088817f97e8e3831a2df970cb16a26",
+                    "date": "2025-06-30T17:13:47Z",
+                    "message": "first-commit"
                 },
                 {
-                    "sha": "3dae620ca42aef085f1f80a94f47f74c336f8cbd",
-                    "date": "2024-06-26T17:20:53Z",
-                    "message": "Update README.md"
+                    "sha": "33b41369e8fba33853af32f950c1ebc0110ed444",
+                    "date": "2025-06-30T17:10:04Z",
+                    "message": "Add files via upload\n\nfirst_commit"
+                }
+            ]
+        }
+    },
+    "pytmx_mapper": {
+        "language": {
+            "Python": 19316
+        },
+        "tree": {
+            ".gitignore": null,
+            "CONTRIBUTE.md": null,
+            "LICENSE": null,
+            "MANIFEST.in": null,
+            "assets": {
+                "Characters": {
+                    "frog.png": null,
+                    "mask.png": null,
+                    "pink.png": null,
+                    "virtual.png": null
+                },
+                "Items": {
+                    "Boxes": {
+                        "box1.png": null,
+                        "box2.png": null,
+                        "box3.png": null
+                    },
+                    "Checkpoints": {
+                        "end.png": null,
+                        "flag.png": null,
+                        "start.png": null
+                    },
+                    "Fruits": {
+                        "Apple.png": null,
+                        "Banana.png": null,
+                        "Cherrie.png": null,
+                        "Kiwi.png": null,
+                        "Melon.png": null,
+                        "Orange.png": null,
+                        "Pineapple.png": null,
+                        "Strawberry.png": null
+                    }
+                },
+                "Main Characters": {
+                    "Appearing (96x96).png": null,
+                    "Desappearing (96x96).png": null,
+                    "Mask Dude": {
+                        "Double Jump (32x32).png": null,
+                        "Fall (32x32).png": null,
+                        "Hit (32x32).png": null,
+                        "Idle (32x32).png": null,
+                        "Jump (32x32).png": null,
+                        "Run (32x32).png": null,
+                        "Wall Jump (32x32).png": null
+                    },
+                    "Ninja Frog": {
+                        "Double Jump (32x32).png": null,
+                        "Fall (32x32).png": null,
+                        "Hit (32x32).png": null,
+                        "Idle (32x32).png": null,
+                        "Jump (32x32).png": null,
+                        "Run (32x32).png": null,
+                        "Wall Jump (32x32).png": null
+                    },
+                    "Pink Man": {
+                        "Double Jump (32x32).png": null,
+                        "Fall (32x32).png": null,
+                        "Hit (32x32).png": null,
+                        "Idle (32x32).png": null,
+                        "Jump (32x32).png": null,
+                        "Run (32x32).png": null,
+                        "Wall Jump (32x32).png": null
+                    },
+                    "Virtual Guy": {
+                        "Double Jump (32x32).png": null,
+                        "Fall (32x32).png": null,
+                        "Hit (32x32).png": null,
+                        "Idle (32x32).png": null,
+                        "Jump (32x32).png": null,
+                        "Run (32x32).png": null,
+                        "Wall Jump (32x32).png": null
+                    }
+                },
+                "Menu": {
+                    "Buttons": {
+                        "Achievements.png": null,
+                        "Back.png": null,
+                        "Close.png": null,
+                        "Leaderboard.png": null,
+                        "Levels.png": null,
+                        "Next.png": null,
+                        "Play.png": null,
+                        "Previous.png": null,
+                        "Restart.png": null,
+                        "Settings.png": null,
+                        "Volume.png": null
+                    },
+                    "Levels": {
+                        "01.png": null,
+                        "02.png": null,
+                        "03.png": null,
+                        "04.png": null,
+                        "05.png": null,
+                        "06.png": null,
+                        "07.png": null,
+                        "08.png": null,
+                        "09.png": null,
+                        "10.png": null,
+                        "11.png": null,
+                        "12.png": null,
+                        "13.png": null,
+                        "14.png": null,
+                        "15.png": null,
+                        "16.png": null,
+                        "17.png": null,
+                        "18.png": null,
+                        "19.png": null,
+                        "20.png": null,
+                        "21.png": null,
+                        "22.png": null,
+                        "23.png": null,
+                        "24.png": null,
+                        "25.png": null,
+                        "26.png": null,
+                        "27.png": null,
+                        "28.png": null,
+                        "29.png": null,
+                        "30.png": null,
+                        "31.png": null,
+                        "32.png": null,
+                        "33.png": null,
+                        "34.png": null,
+                        "35.png": null,
+                        "36.png": null,
+                        "37.png": null,
+                        "38.png": null,
+                        "39.png": null,
+                        "40.png": null,
+                        "41.png": null,
+                        "42.png": null,
+                        "43.png": null,
+                        "44.png": null,
+                        "45.png": null,
+                        "46.png": null,
+                        "47.png": null,
+                        "48.png": null,
+                        "49.png": null,
+                        "50.png": null
+                    },
+                    "Text": {
+                        "Text (Black) (8x10).png": null,
+                        "Text (White) (8x10).png": null
+                    }
+                },
+                "Other": {
+                    "Confetti (16x16).png": null,
+                    "Dust Particle.png": null,
+                    "Shadow.png": null,
+                    "Transition.png": null
+                },
+                "Terrain": {
+                    "Terrain (16x16).png": null
+                },
+                "Traps": {
+                    "Sand Mud Ice (16x6).png": null,
+                    "block.png": null,
+                    "brown_platform.png": null,
+                    "falling_platform.png": null,
+                    "fan.png": null,
+                    "fire.png": null,
+                    "grey_platform.png": null,
+                    "rock_head.png": null,
+                    "saw.png": null,
+                    "spike.png": null,
+                    "spike_head.png": null,
+                    "spiked_ball.png": null,
+                    "trampoline.png": null
+                },
+                "map.tmx": null,
+                "tilesets": {
+                    "Sand Mud Ice.tsx": null,
+                    "Terrain.tsx": null,
+                    "boxs.tsx": null,
+                    "characters.tsx": null,
+                    "checkpoints.tsx": null,
+                    "fruits.tsx": null,
+                    "traps.tsx": null
+                }
+            },
+            "examples": {
+                "animation.py": null,
+                "assets": {
+                    "Characters": {
+                        "frog.png": null,
+                        "mask.png": null,
+                        "pink.png": null,
+                        "virtual.png": null
+                    },
+                    "Items": {
+                        "Boxes": {
+                            "box1.png": null,
+                            "box2.png": null,
+                            "box3.png": null
+                        },
+                        "Checkpoints": {
+                            "end.png": null,
+                            "flag.png": null,
+                            "start.png": null
+                        },
+                        "Fruits": {
+                            "Apple.png": null,
+                            "Banana.png": null,
+                            "Cherrie.png": null,
+                            "Kiwi.png": null,
+                            "Melon.png": null,
+                            "Orange.png": null,
+                            "Pineapple.png": null,
+                            "Strawberry.png": null
+                        }
+                    },
+                    "Main Characters": {
+                        "Appearing (96x96).png": null,
+                        "Desappearing (96x96).png": null,
+                        "Mask Dude": {
+                            "Double Jump (32x32).png": null,
+                            "Fall (32x32).png": null,
+                            "Hit (32x32).png": null,
+                            "Idle (32x32).png": null,
+                            "Jump (32x32).png": null,
+                            "Run (32x32).png": null,
+                            "Wall Jump (32x32).png": null
+                        },
+                        "Ninja Frog": {
+                            "Double Jump (32x32).png": null,
+                            "Fall (32x32).png": null,
+                            "Hit (32x32).png": null,
+                            "Idle (32x32).png": null,
+                            "Jump (32x32).png": null,
+                            "Run (32x32).png": null,
+                            "Wall Jump (32x32).png": null
+                        },
+                        "Pink Man": {
+                            "Double Jump (32x32).png": null,
+                            "Fall (32x32).png": null,
+                            "Hit (32x32).png": null,
+                            "Idle (32x32).png": null,
+                            "Jump (32x32).png": null,
+                            "Run (32x32).png": null,
+                            "Wall Jump (32x32).png": null
+                        },
+                        "Virtual Guy": {
+                            "Double Jump (32x32).png": null,
+                            "Fall (32x32).png": null,
+                            "Hit (32x32).png": null,
+                            "Idle (32x32).png": null,
+                            "Jump (32x32).png": null,
+                            "Run (32x32).png": null,
+                            "Wall Jump (32x32).png": null
+                        }
+                    },
+                    "Menu": {
+                        "Buttons": {
+                            "Achievements.png": null,
+                            "Back.png": null,
+                            "Close.png": null,
+                            "Leaderboard.png": null,
+                            "Levels.png": null,
+                            "Next.png": null,
+                            "Play.png": null,
+                            "Previous.png": null,
+                            "Restart.png": null,
+                            "Settings.png": null,
+                            "Volume.png": null
+                        },
+                        "Levels": {
+                            "01.png": null,
+                            "02.png": null,
+                            "03.png": null,
+                            "04.png": null,
+                            "05.png": null,
+                            "06.png": null,
+                            "07.png": null,
+                            "08.png": null,
+                            "09.png": null,
+                            "10.png": null,
+                            "11.png": null,
+                            "12.png": null,
+                            "13.png": null,
+                            "14.png": null,
+                            "15.png": null,
+                            "16.png": null,
+                            "17.png": null,
+                            "18.png": null,
+                            "19.png": null,
+                            "20.png": null,
+                            "21.png": null,
+                            "22.png": null,
+                            "23.png": null,
+                            "24.png": null,
+                            "25.png": null,
+                            "26.png": null,
+                            "27.png": null,
+                            "28.png": null,
+                            "29.png": null,
+                            "30.png": null,
+                            "31.png": null,
+                            "32.png": null,
+                            "33.png": null,
+                            "34.png": null,
+                            "35.png": null,
+                            "36.png": null,
+                            "37.png": null,
+                            "38.png": null,
+                            "39.png": null,
+                            "40.png": null,
+                            "41.png": null,
+                            "42.png": null,
+                            "43.png": null,
+                            "44.png": null,
+                            "45.png": null,
+                            "46.png": null,
+                            "47.png": null,
+                            "48.png": null,
+                            "49.png": null,
+                            "50.png": null
+                        },
+                        "Text": {
+                            "Text (Black) (8x10).png": null,
+                            "Text (White) (8x10).png": null
+                        }
+                    },
+                    "Other": {
+                        "Confetti (16x16).png": null,
+                        "Dust Particle.png": null,
+                        "Shadow.png": null,
+                        "Transition.png": null
+                    },
+                    "Terrain": {
+                        "Terrain (16x16).png": null
+                    },
+                    "Traps": {
+                        "Sand Mud Ice (16x6).png": null,
+                        "block.png": null,
+                        "brown_platform.png": null,
+                        "falling_platform.png": null,
+                        "fan.png": null,
+                        "fire.png": null,
+                        "grey_platform.png": null,
+                        "rock_head.png": null,
+                        "saw.png": null,
+                        "spike.png": null,
+                        "spike_head.png": null,
+                        "spiked_ball.png": null,
+                        "trampoline.png": null
+                    }
+                },
+                "level.py": null,
+                "main.py": null,
+                "mapdata": {
+                    "Rules": {
+                        "AutoRulesLayer.tmx": null
+                    },
+                    "map.tmx": null,
+                    "rules.txt": null,
+                    "tilesets": {
+                        "Sand Mud Ice.tsx": null,
+                        "Terrain.tsx": null,
+                        "boxs.tsx": null,
+                        "characters.tsx": null,
+                        "checkpoints.tsx": null,
+                        "fruits.tsx": null,
+                        "traps.tsx": null
+                    }
+                },
+                "player": {
+                    "dust_partical.py": null,
+                    "effect.py": null,
+                    "model.py": null
+                },
+                "pytmx_mapper": {
+                    "__init__.py": null,
+                    "animation.py": null,
+                    "camera.py": null,
+                    "layers.py": null,
+                    "map.py": null,
+                    "model.py": null,
+                    "utils.py": null
+                },
+                "settings.py": null,
+                "utils": {
+                    "dependency.py": null,
+                    "partical.py": null
+                }
+            },
+            "pyproject.toml": null,
+            "pytmx_mapper": {
+                "__init__.py": null,
+                "animation.py": null,
+                "camera.py": null,
+                "layers.py": null,
+                "map.py": null,
+                "model.py": null,
+                "utils.py": null
+            },
+            "readme.md": null,
+            "tests": {
+                "__init__.py": null,
+                "test_basic.py": null
+            }
+        },
+        "commits": {
+            "main": [
+                {
+                    "sha": "d7d463d42dc89aa041965820a12ed444f2d5d52f",
+                    "date": "2026-08-15T09:22:41Z",
+                    "message": "change name based separtion to type based"
                 },
                 {
-                    "sha": "af1184babaf1e89fd7543e2e8311b12fb805b9d1",
-                    "date": "2024-06-26T10:41:09Z",
-                    "message": "Update README.md"
+                    "sha": "4bd866eacd79158f48d6147f899ec7898c0571b1",
+                    "date": "2026-08-11T17:40:03Z",
+                    "message": "fix some bugs and add some attributes to reduce data loss"
                 },
                 {
-                    "sha": "7ba4de52ab2314c6e4dec51213b8e64ff2612f31",
-                    "date": "2024-06-26T10:40:27Z",
-                    "message": "Update README.md"
+                    "sha": "31ff9d7d186b4c06ee1981a855beb984ba4cd93d",
+                    "date": "2026-08-06T18:05:19Z",
+                    "message": "add some new attributes in MapRect"
                 },
                 {
-                    "sha": "8f9592c65a2d391f8829f913f2383f4fad029e54",
-                    "date": "2024-06-26T10:36:37Z",
-                    "message": "Update README.md"
+                    "sha": "4b722a859a2b886414d9272c9916388232001b22",
+                    "date": "2026-08-05T10:16:16Z",
+                    "message": "fix common bugs"
                 },
                 {
-                    "sha": "b0ada2fa1d76e33c62661428d9f7d7b1b6f2421d",
-                    "date": "2024-06-26T10:34:12Z",
-                    "message": "Create README.md"
+                    "sha": "cda6e1abee6b86f0f8072ec7f2408f1c77be1cc0",
+                    "date": "2026-08-05T07:38:28Z",
+                    "message": "optimizing tile draw by edge cutting."
                 },
                 {
-                    "sha": "a61b1d5d8edd94c078b4c20c81a4ced863d312d1",
-                    "date": "2024-06-06T19:15:15Z",
-                    "message": "Update app.py"
+                    "sha": "4d4adbf514c2584529467c47271563d0d5f26bea",
+                    "date": "2026-08-04T08:42:14Z",
+                    "message": "remove print use in examples and solve issue related to normal tile animated frames by adding methods get_transfrom_frames_by_gid and get_transfrom_frames_by_gid"
                 },
                 {
-                    "sha": "3353f180e531a1b9aa21d9a0a1959e7a3c5bbd13",
-                    "date": "2024-06-06T18:39:34Z",
-                    "message": "Update app.py"
-                },
-                {
-                    "sha": "91e3d5aa583993e912285c04053d921084209b74",
-                    "date": "2024-06-06T18:33:50Z",
-                    "message": "Update app.py"
-                },
-                {
-                    "sha": "0fbfdde4b15a3267e28083e30eeb11edca598521",
-                    "date": "2024-06-06T18:22:41Z",
-                    "message": "Update app.py"
-                },
-                {
-                    "sha": "cc5ea5eeb1bd728bb0d66cd1d3ba9292ab4636b9",
-                    "date": "2024-06-06T18:14:19Z",
-                    "message": "Update app.py"
-                },
-                {
-                    "sha": "764d75a51978a0c32e4b73f3ec37319e027c6fe8",
-                    "date": "2024-06-06T14:41:20Z",
-                    "message": "Update app.py"
-                },
-                {
-                    "sha": "03892096d6e553c65f2caef3812c0d79603d7617",
-                    "date": "2024-06-06T14:30:48Z",
-                    "message": "Update dashboard.html"
-                },
-                {
-                    "sha": "268c7b271536ff4b9de76b02d59c255851ba0d08",
-                    "date": "2024-06-06T14:02:58Z",
-                    "message": "Add files via upload"
-                },
-                {
-                    "sha": "b75b44a866e4d10c27da3d7cdd32ff26b7ea2547",
-                    "date": "2024-06-04T14:27:22Z",
-                    "message": "Update app.py"
-                },
-                {
-                    "sha": "2b68b1bc3647a8d5be00a3800cb6f062128c16e7",
-                    "date": "2024-06-04T14:19:48Z",
-                    "message": "Add files via upload"
-                },
-                {
-                    "sha": "36a292b272bcaff42ec0749c6f1d10cf1048815c",
-                    "date": "2024-06-03T14:46:53Z",
-                    "message": "payment.html"
-                },
-                {
-                    "sha": "7fc3348310dac2af3d9ff80ddd91cdf2e4a4d8cd",
-                    "date": "2024-06-03T14:44:34Z",
-                    "message": "Add files via upload"
-                },
-                {
-                    "sha": "325737eefa9ecd01db76534930d872e93dd6e657",
-                    "date": "2024-06-03T14:00:04Z",
-                    "message": "Add files via upload"
+                    "sha": "6cd943441872d68f89a73881822ae6b64ce2abe7",
+                    "date": "2026-08-04T07:42:34Z",
+                    "message": "first commit"
                 }
             ]
         }
@@ -347,307 +773,6 @@
                     "sha": "3470de6cbe2941c7f251efb40318a97541e913ca",
                     "date": "2026-03-19T16:29:26Z",
                     "message": "fix bugs"
-                }
-            ]
-        }
-    },
-    "FlappyBirdBot-NEAT-": {
-        "language": {
-            "Python": 14269
-        },
-        "tree": {
-            "README.md": null,
-            "flappyBird": {
-                "bird_brain.pkl": null,
-                "config-feedforward.ini": null,
-                "sprites": {
-                    "0.png": null,
-                    "1.png": null,
-                    "2.png": null,
-                    "3.png": null,
-                    "4.png": null,
-                    "5.png": null,
-                    "6.png": null,
-                    "7.png": null,
-                    "8.png": null,
-                    "9.png": null,
-                    "background-day.png": null,
-                    "background-night.png": null,
-                    "base.png": null,
-                    "best_genome.pkl": null,
-                    "bluebird-downflap.png": null,
-                    "bluebird-midflap.png": null,
-                    "bluebird-upflap.png": null,
-                    "gameover.png": null,
-                    "message.png": null,
-                    "pipe-green.png": null,
-                    "pipe-red.png": null,
-                    "redbird-downflap.png": null,
-                    "redbird-midflap.png": null,
-                    "redbird-upflap.png": null,
-                    "yellowbird-downflap.png": null,
-                    "yellowbird-midflap.png": null,
-                    "yellowbird-upflap.png": null
-                },
-                "test.py": null,
-                "train.py": null
-            }
-        },
-        "commits": {
-            "main": [
-                {
-                    "sha": "a811c7c185c07010d2b96eb8ab67b4885a6a5293",
-                    "date": "2025-07-10T07:16:35Z",
-                    "message": "first_commit"
-                },
-                {
-                    "sha": "d2e65b67917aa9730866182e5ed56971f8f2c3c7",
-                    "date": "2025-07-10T07:07:06Z",
-                    "message": "first_commit"
-                },
-                {
-                    "sha": "bad69c39d1a934619a9b83c73604326f5af86a4a",
-                    "date": "2025-07-10T07:06:16Z",
-                    "message": "Initial commit"
-                }
-            ]
-        }
-    },
-    "JSnake-JS": {
-        "language": {
-            "JavaScript": 57455,
-            "HTML": 1418
-        },
-        "tree": {
-            "CONTRIBUTING.md": null,
-            "JSNAKE": {
-                "Flappy": {
-                    "base.js": null,
-                    "bg.js": null,
-                    "bird.js": null,
-                    "flappy.js": null,
-                    "lpipe.js": null,
-                    "score.js": null,
-                    "sound": {
-                        "flappy_sound.mp3": null,
-                        "game-background-359782.mp3": null
-                    },
-                    "sprites": {
-                        "0.png": null,
-                        "1.png": null,
-                        "2.png": null,
-                        "3.png": null,
-                        "4.png": null,
-                        "5.png": null,
-                        "6.png": null,
-                        "7.png": null,
-                        "8.png": null,
-                        "9.png": null,
-                        "UI": {
-                            "PlayButton.png": null,
-                            "PlayButtonHighlight.png": null,
-                            "QuitButton.png": null,
-                            "QuitButtonHighlight.png": null
-                        },
-                        "background-day.png": null,
-                        "background-night.png": null,
-                        "base.png": null,
-                        "bluebird-downflap.png": null,
-                        "bluebird-midflap.png": null,
-                        "bluebird-upflap.png": null,
-                        "gameover.png": null,
-                        "home.png": null,
-                        "message.png": null,
-                        "pipe-green.png": null,
-                        "pipe-red.png": null,
-                        "play-button.png": null,
-                        "redbird-downflap.png": null,
-                        "redbird-midflap.png": null,
-                        "redbird-upflap.png": null,
-                        "retry.png": null,
-                        "yellowbird-downflap.png": null,
-                        "yellowbird-midflap.png": null,
-                        "yellowbird-upflap.png": null
-                    },
-                    "upipe.js": null
-                },
-                "Icons": {
-                    "flappy.png": null,
-                    "snake.png": null
-                },
-                "MAIN.html": null,
-                "Snake": {
-                    "snake.js": null
-                },
-                "main.js": null,
-                "setting.js": null,
-                "src": {
-                    "abtrsaction_sprite.js": null,
-                    "display.js": null,
-                    "draw.js": null,
-                    "event.js": null,
-                    "font.js": null,
-                    "group.js": null,
-                    "html.js": null,
-                    "image.js": null,
-                    "jsnake.js": null,
-                    "main.js": null,
-                    "random.js": null,
-                    "rect.js": null,
-                    "resources.js": null,
-                    "sound.js": null,
-                    "sprite.js": null,
-                    "surface.js": null
-                }
-            },
-            "LICENCE.txt": null,
-            "README.md": null
-        },
-        "commits": {
-            "main": [
-                {
-                    "sha": "84defb67f3088817f97e8e3831a2df970cb16a26",
-                    "date": "2025-06-30T17:13:47Z",
-                    "message": "first-commit"
-                },
-                {
-                    "sha": "33b41369e8fba33853af32f950c1ebc0110ed444",
-                    "date": "2025-06-30T17:10:04Z",
-                    "message": "Add files via upload\n\nfirst_commit"
-                }
-            ]
-        }
-    },
-    "stock-prediction-model": {
-        "language": {
-            "Python": 6254,
-            "HTML": 3132,
-            "CSS": 2460,
-            "JavaScript": 1216
-        },
-        "tree": {
-            "README.md": null,
-            "__pycache__": {
-                "prediction_model.cpython-310.pyc": null
-            },
-            "app.py": null,
-            "keras_model.keras": null,
-            "prediction_model.py": null,
-            "static": {
-                "CSS": {
-                    "home-style.css": null,
-                    "pridic-style.css": null
-                },
-                "GRAPH_IMG": {
-                    "close_graph.png": null,
-                    "ma100_graph.png": null,
-                    "ma200_graph.png": null,
-                    "prediction_orignal_graph.png": null,
-                    "tsla.png": null
-                },
-                "JS": {
-                    "script.js": null
-                }
-            },
-            "templates": {
-                "home.html": null,
-                "predic.html": null
-            }
-        },
-        "commits": {
-            "main": [
-                {
-                    "sha": "95ffcf9d9adf2d0288fbc7e818b702712896bbc8",
-                    "date": "2024-12-18T17:46:52Z",
-                    "message": "Update README.md"
-                },
-                {
-                    "sha": "63e76aa04a8484991768527d229b7a1eebd1e6f5",
-                    "date": "2024-09-26T19:16:23Z",
-                    "message": "Create README.md"
-                },
-                {
-                    "sha": "b38cc9ec090c837e37b9273ec2903d9f1ba58523",
-                    "date": "2024-09-26T19:16:03Z",
-                    "message": "Add files via upload"
-                }
-            ]
-        }
-    },
-    "TRIPYY": {
-        "language": {
-            "HTML": 50971,
-            "Python": 11082,
-            "JavaScript": 10190,
-            "CSS": 5910
-        },
-        "tree": {
-            ".gitignore": null,
-            "LICENSE": null,
-            "README.md": null,
-            "TRIPYY": {
-                ".gitignore": null,
-                "app.py": null,
-                "coord.py": null,
-                "custom.py": null,
-                "requirements.txt": null,
-                "static": {
-                    "bootstrap": {
-                        "bootstrap.min.css": null,
-                        "new.html": null
-                    },
-                    "css": {
-                        "indexStyle.css": null,
-                        "loginStyle.css": null,
-                        "mapStyle.css": null
-                    },
-                    "img": {
-                        "bg": {
-                            "bg-2.jpg": null,
-                            "bg.jpg": null,
-                            "trees.png": null,
-                            "valley.jpg": null
-                        },
-                        "coin": {
-                            "geoCoin_r.webp": null,
-                            "mapCoin_r.webp": null,
-                            "mapcut_r.webp": null,
-                            "placeCoin_r.webp": null,
-                            "weatherCoin_r.webp": null
-                        },
-                        "entity": {
-                            "baloon.png": null,
-                            "btn-hand.png": null,
-                            "dot_r.png": null,
-                            "image.png": null
-                        },
-                        "guide.png": null,
-                        "icon": {
-                            "100.png": null,
-                            "50.png": null
-                        }
-                    },
-                    "js": {
-                        "mapScript.js": null
-                    }
-                },
-                "templates": {
-                    "dashboard.html": null,
-                    "guide.html": null,
-                    "index.html": null,
-                    "login.html": null,
-                    "mapMain.html": null,
-                    "otp.html": null,
-                    "signup.html": null
-                }
-            }
-        },
-        "commits": {
-            "main": [
-                {
-                    "sha": "95d581dd4ca3d22c3c567770b3b1b7f3c7aa31ea",
-                    "date": "2026-03-20T10:14:28Z",
-                    "message": "remove keys"
                 }
             ]
         }

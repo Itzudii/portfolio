@@ -39,13 +39,15 @@ if __name__ == '__main__':
     import warnings
 
     data = []
+    REPO_NAMES = ['itzudii',"JSnake-JS","pytmx_mapper","CortexFS"]
+    URL = 'https://api.github.com/repos/Itzudii/'
 
-    repos = get('https://api.github.com/users/Itzudii/repos')
+    repos = [get(f'{URL}{name}')for name in REPO_NAMES]
 
     for repo in repos:
         data.append(get_info_proj(repo))
 
-    data = [dat for dat in data if 'featured' in dat['topics']]
+    # data = [dat for dat in data if 'featured' in dat['topics']]
 
     names = [dict['name'] for dict in data]
 

@@ -7,20 +7,22 @@
         "Passionate about problem-solving and continuous learning."
     ],
     "experience": "Fresher",
-    "projects-shipped": "1",
+    "projects-shipped": "2",
     "skills": [
         "HTML",
         "CSS",
         "JavaScript",
         "Python",
-        "Java",
         "Flask",
         "Data Structures",
         "Pygame",
-        "Github"
+        "Github",
+        "Git",
+        "Docker",
+        "Linux"
     ],
     "location": [
-        "Indore / Remote",
+        "Indore / (remote | onsite)",
         "UTC +5:30"
     ],
     "education": [
@@ -38,7 +40,8 @@
     "tags": [
         "Developer",
         "AI Enthusiast",
-        "Problem Solver"
+        "Problem Solver",
+        "Backend Developer"
     ],
     "article": {
         "para1": "I am a software developer with a strong interest in building scalable applications and AI-driven solutions. I enjoy working on real-world problems and turning ideas into functional products.",
@@ -47,26 +50,32 @@
     "skill-deep": [
         {
             "skill": "JavaScript",
-            "lvl": "Intermediate",
-            "pro": 3,
-            "years": "1-2 years"
+            "lvl": "Beginner",
+            "pro": 1,
+            "years": "1 years"
         },
         {
             "skill": "Python",
             "lvl": "Expert",
             "pro": 4,
-            "years": "1-2 years"
+            "years": "1 years"
         },
         {
-            "skill": "Flask",
+            "skill": "FastAPIs",
             "lvl": "Expert",
-            "pro": 3,
+            "pro": 4,
             "years": "1 year"
         },
         {
-            "skill": "Java",
-            "lvl": "Beginner",
-            "pro": 2,
+            "skill": "Git & Github",
+            "lvl": "Intermediate",
+            "pro": 3,
+            "years": "6 months"
+        },
+        {
+            "skill": "Docker",
+            "lvl": "Intermediate",
+            "pro": 3,
             "years": "6 months"
         }
     ],
@@ -99,13 +108,24 @@
                 "Worked with apis",
                 "Develop micro Services"
             ]
+        },
+        {
+            "position": "Python Developer",
+            "compony": "Black Grapes Groupes",
+            "des": "Worked on backend Project, developed microservices, and integrated APIs.",
+            "work": [
+                "Develop Medical Form Automation",
+                "Develop fees management system",
+                "Develop asset management system",
+                "Develop TaskFlow:task management system"
+            ]
         }
     ],
     "terminal": {
         "whoami": "Uditya Patel, Software Developer",
         "skill": [
-            "Python, JavaScript, Flask",
-            "HTML, CSS, AI/ML Basics"
+            "Python, JavaScript, FastAPIs",
+            "Docker, Git, Github, Linux"
         ],
         "stat": [
             "5+ projects built",
@@ -124,7 +144,7 @@
         ]
     },
     "let-work": {
-        "des": "I am open to internships, freelance work, and entry-level opportunities to apply and grow my development skills.",
+        "des": "I am open to full-time, freelance work, and entry-level opportunities to apply and grow my development skills.",
         "email": "pateluditya2004@gmail.com"
     },
     "resume": "./resume/resume.pdf"
