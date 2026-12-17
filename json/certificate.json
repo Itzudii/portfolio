@@ -48,6 +48,12 @@
     "src": "certs/Internship(code_alpha).pdf"  
   },
   {
+    "title": "Internship",
+    "issuer": "Black Grapes Group",
+    "date": "july 2026-jan 2027",
+    "src": "certs/Internship(code_alpha).pdf"  
+  },
+  {
     "title": "AWS Workshop",
     "issuer": "Sage University",
     "date": "sep 2024",
